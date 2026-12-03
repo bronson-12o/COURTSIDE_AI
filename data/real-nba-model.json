@@ -1,7 +1,7 @@
 {
   "kind": "HISTORICAL_PRE-GAME_NBA_WIN_MODEL",
-  "generated_at_utc": "2026-12-02T09:15:22.702412+00:00",
-  "data_through": "2026-12-01",
+  "generated_at_utc": "2026-12-03T13:39:14.581060+00:00",
+  "data_through": "2026-12-02",
   "origin": "https://github.com/llimllib/nba_data",
   "training_source": "NBA completed regular-season game team logs, community mirror",
   "target": "Home team wins completed NBA game",
@@ -10,47 +10,47 @@
     "last_5_margin_difference_scaled_by_20"
   ],
   "weights": [
-    0.20983481611213933,
-    0.9879502100055905
+    0.2094339125931671,
+    0.9845381604999407
   ],
-  "train_samples": 3108,
-  "test_samples": 801,
-  "test_start_date": "2026-02-02",
-  "test_log_loss": 0.62598,
-  "baseline_log_loss": 0.69013,
+  "train_samples": 3112,
+  "test_samples": 808,
+  "test_start_date": "2026-02-03",
+  "test_log_loss": 0.6254,
+  "baseline_log_loss": 0.69008,
   "limitations": "Pregame game-level baseline only. Last-five game margin proxy. Does not model injuries, rosters, in-game strategy, or possessions. Outdated form can make predictions stale.",
   "teams": [
     {
       "id": "1610612737",
       "name": "Atlanta Hawks",
       "abbreviation": "ATL",
-      "recent_margin": 8.8,
+      "recent_margin": 4.4,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612738",
       "name": "Boston Celtics",
       "abbreviation": "BOS",
-      "recent_margin": 3.2,
+      "recent_margin": 4.6,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612751",
       "name": "Brooklyn Nets",
       "abbreviation": "BKN",
-      "recent_margin": -9.8,
+      "recent_margin": -3.0,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612766",
       "name": "Charlotte Hornets",
       "abbreviation": "CHA",
-      "recent_margin": -2.4,
+      "recent_margin": -0.8,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612741",
@@ -72,25 +72,25 @@
       "id": "1610612742",
       "name": "Dallas Mavericks",
       "abbreviation": "DAL",
-      "recent_margin": 2.2,
+      "recent_margin": -1.4,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612743",
       "name": "Denver Nuggets",
       "abbreviation": "DEN",
-      "recent_margin": -5.2,
+      "recent_margin": -9.6,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612765",
       "name": "Detroit Pistons",
       "abbreviation": "DET",
-      "recent_margin": 5.8,
+      "recent_margin": 9.4,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612744",
@@ -112,33 +112,33 @@
       "id": "1610612754",
       "name": "Indiana Pacers",
       "abbreviation": "IND",
-      "recent_margin": -2.0,
+      "recent_margin": 1.0,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612746",
       "name": "LA Clippers",
       "abbreviation": "LAC",
-      "recent_margin": -4.6,
+      "recent_margin": -2.6,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612747",
       "name": "Los Angeles Lakers",
       "abbreviation": "LAL",
-      "recent_margin": 3.4,
+      "recent_margin": 4.2,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612763",
       "name": "Memphis Grizzlies",
       "abbreviation": "MEM",
-      "recent_margin": 3.0,
+      "recent_margin": 0.2,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612748",
@@ -152,65 +152,65 @@
       "id": "1610612749",
       "name": "Milwaukee Bucks",
       "abbreviation": "MIL",
-      "recent_margin": -0.4,
+      "recent_margin": 0.8,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612750",
       "name": "Minnesota Timberwolves",
       "abbreviation": "MIN",
-      "recent_margin": 11.0,
+      "recent_margin": 6.2,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612740",
       "name": "New Orleans Pelicans",
       "abbreviation": "NOP",
-      "recent_margin": -4.2,
+      "recent_margin": -0.8,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612752",
       "name": "New York Knicks",
       "abbreviation": "NYK",
-      "recent_margin": -1.4,
+      "recent_margin": -5.0,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612760",
       "name": "Oklahoma City Thunder",
       "abbreviation": "OKC",
-      "recent_margin": -4.4,
+      "recent_margin": -4.0,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612753",
       "name": "Orlando Magic",
       "abbreviation": "ORL",
-      "recent_margin": -0.8,
+      "recent_margin": 0.4,
       "recent_games": 5,
-      "last_game": "2026-11-29"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612755",
       "name": "Philadelphia 76ers",
       "abbreviation": "PHI",
-      "recent_margin": -3.6,
+      "recent_margin": 3.0,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612756",
       "name": "Phoenix Suns",
       "abbreviation": "PHX",
-      "recent_margin": -5.8,
+      "recent_margin": -3.6,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612757",
@@ -224,25 +224,25 @@
       "id": "1610612758",
       "name": "Sacramento Kings",
       "abbreviation": "SAC",
-      "recent_margin": -12.0,
+      "recent_margin": -15.2,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612759",
       "name": "San Antonio Spurs",
       "abbreviation": "SAS",
-      "recent_margin": 5.6,
+      "recent_margin": 4.6,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612761",
       "name": "Toronto Raptors",
       "abbreviation": "TOR",
-      "recent_margin": 6.0,
+      "recent_margin": 3.2,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-02"
     },
     {
       "id": "1610612762",
