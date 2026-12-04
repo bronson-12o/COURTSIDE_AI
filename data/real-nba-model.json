@@ -1,7 +1,7 @@
 {
   "kind": "HISTORICAL_PRE-GAME_NBA_WIN_MODEL",
-  "generated_at_utc": "2026-12-03T13:39:14.581060+00:00",
-  "data_through": "2026-12-02",
+  "generated_at_utc": "2026-12-04T19:49:02.300624+00:00",
+  "data_through": "2026-12-03",
   "origin": "https://github.com/llimllib/nba_data",
   "training_source": "NBA completed regular-season game team logs, community mirror",
   "target": "Home team wins completed NBA game",
@@ -10,14 +10,14 @@
     "last_5_margin_difference_scaled_by_20"
   ],
   "weights": [
-    0.2094339125931671,
-    0.9845381604999407
+    0.20662170087010298,
+    0.9868493786248661
   ],
-  "train_samples": 3112,
-  "test_samples": 808,
-  "test_start_date": "2026-02-03",
-  "test_log_loss": 0.6254,
-  "baseline_log_loss": 0.69008,
+  "train_samples": 3122,
+  "test_samples": 801,
+  "test_start_date": "2026-02-04",
+  "test_log_loss": 0.62546,
+  "baseline_log_loss": 0.68944,
   "limitations": "Pregame game-level baseline only. Last-five game margin proxy. Does not model injuries, rosters, in-game strategy, or possessions. Outdated form can make predictions stale.",
   "teams": [
     {
@@ -56,17 +56,17 @@
       "id": "1610612741",
       "name": "Chicago Bulls",
       "abbreviation": "CHI",
-      "recent_margin": 3.4,
+      "recent_margin": 2.2,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-03"
     },
     {
       "id": "1610612739",
       "name": "Cleveland Cavaliers",
       "abbreviation": "CLE",
-      "recent_margin": -9.2,
+      "recent_margin": -8.6,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-03"
     },
     {
       "id": "1610612742",
@@ -144,9 +144,9 @@
       "id": "1610612748",
       "name": "Miami Heat",
       "abbreviation": "MIA",
-      "recent_margin": 3.2,
+      "recent_margin": 2.0,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-03"
     },
     {
       "id": "1610612749",
@@ -216,9 +216,9 @@
       "id": "1610612757",
       "name": "Portland Trail Blazers",
       "abbreviation": "POR",
-      "recent_margin": 7.6,
+      "recent_margin": 6.0,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-03"
     },
     {
       "id": "1610612758",
@@ -248,17 +248,17 @@
       "id": "1610612762",
       "name": "Utah Jazz",
       "abbreviation": "UTA",
-      "recent_margin": -3.8,
+      "recent_margin": -5.2,
       "recent_games": 5,
-      "last_game": "2026-12-01"
+      "last_game": "2026-12-03"
     },
     {
       "id": "1610612764",
       "name": "Washington Wizards",
       "abbreviation": "WAS",
-      "recent_margin": -5.6,
+      "recent_margin": -7.2,
       "recent_games": 5,
-      "last_game": "2026-11-30"
+      "last_game": "2026-12-03"
     }
   ]
 }
