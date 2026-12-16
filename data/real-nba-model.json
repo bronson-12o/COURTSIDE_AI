@@ -1,7 +1,7 @@
 {
   "kind": "HISTORICAL_PRE-GAME_NBA_WIN_MODEL",
-  "generated_at_utc": "2026-12-15T08:48:58.832470+00:00",
-  "data_through": "2026-12-14",
+  "generated_at_utc": "2026-12-16T05:07:30.008702+00:00",
+  "data_through": "2026-12-15",
   "origin": "https://github.com/llimllib/nba_data",
   "training_source": "NBA completed regular-season game team logs, community mirror",
   "target": "Home team wins completed NBA game",
@@ -10,14 +10,14 @@
     "last_5_margin_difference_scaled_by_20"
   ],
   "weights": [
-    0.20457129404569716,
-    0.984350360766112
+    0.20242070016194952,
+    0.9903481302963967
   ],
-  "train_samples": 3171,
-  "test_samples": 807,
-  "test_start_date": "2026-02-11",
-  "test_log_loss": 0.62578,
-  "baseline_log_loss": 0.68993,
+  "train_samples": 3185,
+  "test_samples": 794,
+  "test_start_date": "2026-02-12",
+  "test_log_loss": 0.62653,
+  "baseline_log_loss": 0.6897,
   "limitations": "Pregame game-level baseline only. Last-five game margin proxy. Does not model injuries, rosters, in-game strategy, or possessions. Outdated form can make predictions stale.",
   "teams": [
     {
@@ -64,9 +64,9 @@
       "id": "1610612739",
       "name": "Cleveland Cavaliers",
       "abbreviation": "CLE",
-      "recent_margin": -15.6,
+      "recent_margin": -13.0,
       "recent_games": 5,
-      "last_game": "2026-12-12"
+      "last_game": "2026-12-15"
     },
     {
       "id": "1610612742",
@@ -232,9 +232,9 @@
       "id": "1610612759",
       "name": "San Antonio Spurs",
       "abbreviation": "SAS",
-      "recent_margin": 6.8,
+      "recent_margin": 9.0,
       "recent_games": 5,
-      "last_game": "2026-12-13"
+      "last_game": "2026-12-15"
     },
     {
       "id": "1610612761",
